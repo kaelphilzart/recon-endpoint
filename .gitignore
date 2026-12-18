@@ -1,0 +1,23 @@
+# Binary hasil go build (jangan di-push ke GitHub)
+recon-endpoint
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# File test & coverage Go
+*.test
+*.out
+coverage.txt
+
+# File sistem macOS & Editor/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# File output hasil scanning lokal
+*.json
+*.txt
+!go.mod
+!go.sum
